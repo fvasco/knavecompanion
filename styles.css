@@ -169,7 +169,36 @@ a:focus-visible {
 }
 
 .site-footer {
-    padding: .75rem 1rem;
+    padding: 1.25rem 1rem;
     border-top: 1px solid var(--border);
+    color: var(--muted);
     text-align: center;
+}
+
+.contact-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1.5rem clamp(2rem, 7vw, 5rem);
+    margin-top: clamp(3rem, 7vw, 5rem);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border: 1px solid var(--accent);
+    border-radius: .6rem;
+    background: var(--surface);
+}
+
+.contact-section p {
+    max-width: 60ch;
+    margin: .75rem 0 0;
+}
+
+.contact-section > a,
+.contact-section img {
+    display: block;
+}
+
+@media (max-width: 36rem) {
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
 }

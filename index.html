@@ -4,9 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Create and manage characters for Ben Milton's Knave tabletop RPG on Android or in your browser.">
+    <meta name="author" content="Francesco Vasco">
+    <meta name="application-name" content="Knave Companion">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#151a19">
+    <meta name="color-scheme" content="dark">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Knave Companion">
+    <meta property="og:title" content="Knave Companion | Character tools for Knave">
+    <meta property="og:description" content="Roll up a character, pack your gear, and keep track of what happens at the table. Available for Android and the web.">
+    <meta property="og:url" content="https://fvasco.github.io/knavecompanion/">
+    <meta property="og:image" content="https://fvasco.github.io/knavecompanion/header.webp">
+    <meta property="og:image:secure_url" content="https://fvasco.github.io/knavecompanion/header.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1376">
+    <meta property="og:image:height" content="768">
+    <meta property="og:image:alt" content="Knave Companion character tools">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Knave Companion | Character tools for Knave">
+    <meta name="twitter:description" content="Create and manage characters for Knave on Android or in your browser.">
+    <meta name="twitter:image" content="https://fvasco.github.io/knavecompanion/header.webp">
+    <meta name="twitter:image:alt" content="Knave Companion character tools">
+
     <title>Knave Companion | Character tools for Knave</title>
+    <link rel="canonical" href="https://fvasco.github.io/knavecompanion/">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "Knave Companion",
+            "description": "Create and manage characters for Ben Milton's Knave tabletop RPG on Android or in your browser.",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Android, Web",
+            "image": "https://fvasco.github.io/knavecompanion/header.webp",
+            "url": "https://fvasco.github.io/knavecompanion/",
+            "installUrl": "https://play.google.com/store/apps/details?id=io.github.fvasco.knavecompanion",
+            "author": {
+                "@type": "Person",
+                "name": "Francesco Vasco"
+            },
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR"
+            }
+        }
+    </script>
 </head>
 <body>
     <div class="masthead">
@@ -47,6 +95,17 @@
             <a class="button" href="https://questingblog.com/knave/">Find the Knave rulebook</a>
         </section>
 
+        <section class="contact-section" aria-labelledby="contact">
+            <div>
+                <h2 id="contact">Support Knave Companion</h2>
+                <p>If this toolkit helped your game, you can support its development or get in touch.</p>
+                <p>Contact me: <span id="mail"></span></p>
+            </div>
+            <a href="https://www.paypal.com/donate/?hosted_button_id=G9TYY7SSC3KPQ">
+                <img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif" width="110" height="31" alt="Donate with PayPal">
+            </a>
+        </section>
+
         <section class="section prose" aria-labelledby="privacy">
             <h2 id="privacy">Privacy at a glance</h2>
             <p>No account is required. Saves stay in the app on your device or in your browser, with no cross-device sync. Android may include saves in system backups and uses Google AdMob.</p>
@@ -55,5 +114,10 @@
     <footer class="site-footer">
         <a href="privacy.html">Privacy Policy</a>
     </footer>
+    <script>
+        const domain = "yahoo.it";
+        const user = "fsco_v-github";
+        document.getElementById("mail").innerHTML = `<a href="mailto:${user}@${domain}">${user}@${domain}</a>`;
+    </script>
 </body>
 </html>
